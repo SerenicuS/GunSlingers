@@ -1,0 +1,14 @@
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\bin\Debug\net9.0-windows\GunSlingers.exe
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\bin\Debug\net9.0-windows\GunSlingers.deps.json
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\bin\Debug\net9.0-windows\GunSlingers.runtimeconfig.json
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\bin\Debug\net9.0-windows\GunSlingers.dll
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\bin\Debug\net9.0-windows\GunSlingers.pdb
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.AssemblyInfoInputs.cache
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.AssemblyInfo.cs
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.csproj.CoreCompileInputs.cache
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.dll
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\refint\GunSlingers.dll
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.pdb
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\GunSlingers.genruntimeconfig.cache
+D:\Jetbrains_IDE_Projects\rider\GunSlingers\GunSlingers\obj\Debug\net9.0-windows\ref\GunSlingers.dll
